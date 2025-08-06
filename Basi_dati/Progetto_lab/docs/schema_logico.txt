@@ -1,0 +1,29 @@
+Negozio(id PK, citta, via, civico, ora_apertura, ora_chiusura, chiuso_definitivamente)
+Manager(negozio PK, nome, cognome, password)
+Cliente(codice_fiscale PK, nome, cognome)
+Utente(cliente PK, email, password)
+Tessera(cliente PK, negozio, saldo, data_emissione)
+Prodotto(id PK, nome, descrizione)
+Magazzino_negozio(negozio PK, prodotto PK, quantita, prezzo_cad)
+Fattura(id PK, cliente, negozio, data, sconto_percentuale)
+Prodotto_fattura(id PK, fattura, prodotto, quantita, prezzo_cad)
+Fornitore(p_iva PK, nome, citta, via, civico)
+Magazzino_fornitore(fornitore PK, prodotto PK, quantita, prezzo_cad)
+Ordine(id PK, negozio, fornitore, prodotto, data_consegna, quantita, prezzo_cad)
+
+                    CHIAVI ESTERNE
+Manager.negozio                 -> Negozio.id
+Utente.cliente                  -> Cliente.codice_fiscale
+Tessera.cliente                 -> Cliente.codice_fiscale
+Tessera.negozio                 -> Negozio.id
+Magazzino_negozio.negozio       -> Negozio.id
+Magazzino_negozio.prodotto      -> Prodotto.id
+Fattura.negozio                 -> Negozio.id
+Fattura.cliente                 -> Cliente.id
+Prodotto_fattura.fattura        -> Fattura.id
+Prodotto_fattura.prodotto       -> Prodotto.id
+Magazzino_fornitore.negozio     -> Negozio.id
+Magazzino_fornitore.prodotto    -> Prodotto.id
+Ordine.negozio                  -> Negozio.id
+Ordine.fornitore                -> Fornitore.p_iva
+Ordine.prodotto                 -> Prodotto.id
