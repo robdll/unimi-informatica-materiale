@@ -1,4 +1,9 @@
 # unimi-informatica-materiale
+
+>**_ARCHIVIAZIONE_**: dopo 2 anni, ho deciso di archiviare la repository e non pubblicare più appunti e materiali prodotti durante lo studio. Ritengo che il
+materiale prodotto da uno studente durante lo studio sia, salvo eccezioni, troppo superficiale e non corretto, e dunque che non valga la pena divulgarlo e possa 
+anzi diventare dannoso. Il materiale di studio principale deve essere il libro. Tutto quello che produrrò verrà archiviato nel mio cloud e lo condividirò qualora effettivamente serva ad amici o conoscenti. Auguro buono studio a tutti quanti.
+
 Tutto il materiale qui presente è da intendersi sotto licenza MIT, fateci quello che volete.
 
 Materiale da me prodotto (solo degli esami passati) durante i corsi del CdL in informatica triennale presso unimi. Leggere i file README di ogni insegnamento per i dettagli.
